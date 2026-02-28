@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 3 – Links e Âncoras</title>
+    <style>
+        section {
+            margin-bottom: 2em;
+            padding: 1em;
+            border-bottom: 1px solid #ccc;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+        }
+        a {
+            color: #0066cc;
+        }
+    </style>
+</head>
+
+<body id="topo">
+    <h1>Aula 3 – Links e Âncoras</h1>
+
+    <nav>
+        <p><strong>Navegação rápida:</strong>
+            <a href="#hyperlinks">1. Hyperlinks</a> |
+            <a href="#caminhos">2. Caminhos</a> |
+            <a href="#ancoras-locais">3. Âncoras locais</a> |
+            <a href="#ancoras-bidirecionais">4. Âncoras bidirecionais</a>
+        </p>
+    </nav>
+
+    <section id="hyperlinks">
+        <h2>1. Criação de Hyperlinks</h2>
+        <p>Hyperlinks são criados com a tag <code>&lt;a&gt;</code> e o atributo <code>href</code> (endereço do destino). O texto entre as tags torna-se clicável.</p>
+        <p><strong>Exemplo:</strong></p>
+        <p><a href="https://www.fateb.br/" target="_blank">Acessar site da Fateb</a></p>
+        <p><small>Sintaxe: <code>&lt;a href="URL" target="_blank"&gt;texto&lt;/a&gt;</code> — <code>target="_blank"</code> abre em nova aba.</small></p>
+    </section>
+
+    <section id="caminhos">
+        <h2>2. Caminhos Relativos e Absolutos</h2>
+        
+        <h3>Caminho absoluto</h3>
+        <p>URL completa, incluindo protocolo e domínio. Usado para links externos.</p>
+        <p><strong>Exemplo:</strong> <a href="https://www.fateb.br/?p=home" target="_blank">https://www.fateb.br/?p=home</a></p>
+        
+        <h3>Caminho relativo</h3>
+        <p>Caminho em relação ao arquivo atual. <code>./</code> = pasta atual; <code>../</code> = pasta anterior.</p>
+        <p><strong>Exemplos:</strong></p>
+        <ul>
+            <li><a href="./material/docente.html">Corpo Docente</a> — arquivo em subpasta (<code>./material/docente.html</code>)</li>
+            <li>De <code>material/docente.html</code> para voltar: <code>../index.html</code></li>
+        </ul>
+    </section>
+
+    <section id="ancoras-locais">
+        <h2>3. Âncoras Locais</h2>
+        <p>Âncoras permitem navegar para seções específicas da mesma página. Use o atributo <code>id</code> no destino e <code>href="#id"</code> no link.</p>
+        <p><strong>Exemplo:</strong> Use os links no topo desta página para ir diretamente a cada seção.</p>
+        <p><small>Sintaxe: <code>&lt;a href="#secao"&gt;Ir para seção&lt;/a&gt;</code> e <code>&lt;section id="secao"&gt;</code></small></p>
+    </section>
+
+    <section id="ancoras-bidirecionais">
+        <h2>4. Âncoras Bidirecionais</h2>
+        <p>Links que permitem ir e voltar entre páginas ou seções. Cada página tem um link de retorno para a outra.</p>
+        <p><strong>Exemplos:</strong></p>
+        <ul>
+            <li><a href="./material/docente.html">Ir para Corpo Docente</a> — a página docente tem link <strong>Voltar ao índice</strong> que retorna aqui</li>
+            <li><a href="#topo">Voltar ao topo</a> — âncora na mesma página (bidirecional)</li>
+        </ul>
+    </section>
+
+    <hr>
+    <h3>Exemplo prático – Lista com links</h3>
+    <ul>
+        <li><strong>Cursos</strong>
+            <ol>
+                <li>Administração</li>
+                <li>Ciências Contábeis</li>
+                <li>Direito</li>
+                <li>Engenharia de Software
+                    <ol type="a">
+                        <li><a href="./material/docente.html">Corpo Docente</a></li>
+                        <li>Disciplinas</li>
+                    </ol>
+                </li>
+                <li>Pedagogia</li>
+            </ol>
+        </li>
+    </ul>
+    <p><a href="#topo">Voltar ao topo</a></p>
+</body>
+
+</html>
